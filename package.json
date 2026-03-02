@@ -1,5 +1,5 @@
 {
-  "name": "awwwards-furrow-studio",
+  "name": "webpage1",
   "private": true,
   "description": "Awwwards Furrow Website rebuilt with Gatsby, Framer Motion and Styled Components",
   "keywords": [
@@ -7,10 +7,10 @@
   ],
   "version": "0.1.0",
   "license": "MIT",
-  "author": "Francis Lagares <francis.lagares@gmail.com>",
+  "author": "Kevin B. Gomez Rocha <runinbk@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/francislagares/awwwards-furrow-studio"
+    "url": "https://github.com/runinbk/webpage1"
   },
   "dependencies": {
     "@types/react": "^17.0.3",
